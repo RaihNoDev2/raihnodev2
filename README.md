@@ -56,13 +56,13 @@ I build tools, applications and infrastructure with a focus on efficiency, relia
 
 <div align="center">
 
-<h3>EVERASTRAL</h3>
+<h3>EverAstral</h3>
 
 **Engineering software beyond the ordinary.**
 
 Modern applications. Scalable infrastructure. Powerful developer tools.
 
-<a href="https://discord.gg/6BDacTNmNK">
+<a href="https://discord.gg/cds8dads9B">
 <img src="https://img.shields.io/badge/EXPLORE_THE_COMMUNITY-9F3047?style=for-the-badge&logo=discord&logoColor=white"/>
 </a>
 
