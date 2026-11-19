@@ -1,17 +1,12 @@
-
-<div align="center">
-
-<img src="https://blob.squarecloud.dev/pub/e7f9f70ccbb0f2e5b81cd022019f8a07cd7c97c3/BannerValence.png" width="100%" alt="Valence Applications"/>
-
-<br/>
+ <div align="center">
 
 <a href="https://github.com/RaihNodev2">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=24&duration=2800&pause=1000&color=FF203A&center=true&vCenter=true&width=650&lines=Hey%2C+I'm+RaihNoDev.;Software+%26+Systems+Developer;Building+the+next+generation.;Performance.+Precision.+Innovation." alt="Typing Animation"/>
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=24&duration=2800&pause=1000&color=DC5368&center=true&vCenter=true&width=650&lines=Hey%2C+I'm+RaihNoDev.;Software+%26+Systems+Developer;Building+the+next+generation.;Performance.+Precision.+Innovation." alt="Typing Animation"/>
 </a>
 
 <br/>
 
-<img src="https://komarev.com/ghpvc/?username=RaihNodev2&style=for-the-badge&color=dc143c&label=PROFILE+VIEWS" alt="Profile Views"/>
+<img src="https://komarev.com/ghpvc/?username=RaihNodev2&style=for-the-badge&color=9F3047&label=PROFILE+VIEWS" alt="Profile Views"/>
 
 <br/><br/>
 
@@ -19,7 +14,7 @@
 <img src="https://img.shields.io/badge/GITHUB-0D1117?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 <a href="https://discord.gg/6BDacTNmNK">
-<img src="https://img.shields.io/badge/DISCORD-DC143C?style=for-the-badge&logo=discord&logoColor=white"/>
+<img src="https://img.shields.io/badge/DISCORD-9F3047?style=for-the-badge&logo=discord&logoColor=white"/>
 </a>
 
 </div>
@@ -32,7 +27,7 @@
 const developer = {
   name: "RaihNoDev",
   role: "Software Developer",
-  company: "Valence Applications",
+  company: "EverAstral",
 
   interests: [
     "Systems Programming",
@@ -44,7 +39,7 @@ const developer = {
 
   projects: {
     language: "Typeyts",
-    organization: "Valence Applications"
+    organization: "EverAstral"
   },
 
   philosophy: "Build beyond expectations."
@@ -61,14 +56,14 @@ I build tools, applications and infrastructure with a focus on efficiency, relia
 
 <div align="center">
 
-<h3>VALENCE APPLICATIONS</h3>
+<h3>EVERASTRAL</h3>
 
 **Engineering software beyond the ordinary.**
 
 Modern applications. Scalable infrastructure. Powerful developer tools.
 
 <a href="https://discord.gg/6BDacTNmNK">
-<img src="https://img.shields.io/badge/EXPLORE_THE_COMMUNITY-DC143C?style=for-the-badge&logo=discord&logoColor=white"/>
+<img src="https://img.shields.io/badge/EXPLORE_THE_COMMUNITY-9F3047?style=for-the-badge&logo=discord&logoColor=white"/>
 </a>
 
 <br/><br/>
@@ -111,12 +106,12 @@ A programming language and compiler project exploring performance, optimization 
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=RaihNodev2&show_icons=true&hide_border=true&bg_color=0D1117&title_color=FF203A&icon_color=FF203A&text_color=C9D1D9&ring_color=FF203A" alt="GitHub Stats"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=RaihNodev2&show_icons=true&hide_border=true&bg_color=0D1117&title_color=DC5368&icon_color=DC5368&text_color=C9D1D9&ring_color=DC5368" alt="GitHub Stats"/>
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=RaihNodev2&layout=compact&hide_border=true&bg_color=0D1117&title_color=FF203A&text_color=C9D1D9" alt="Top Languages"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=RaihNodev2&layout=compact&hide_border=true&bg_color=0D1117&title_color=DC5368&text_color=C9D1D9" alt="Top Languages"/>
 
 <br/><br/>
 
-<img src="https://streak-stats.demolab.com?user=RaihNodev2&theme=dark&hide_border=true&background=0D1117&ring=FF203A&fire=FF203A&currStreakLabel=FF203A" alt="GitHub Streak"/>
+<img src="https://streak-stats.demolab.com?user=RaihNodev2&theme=dark&hide_border=true&background=0D1117&ring=DC5368&fire=DC5368&currStreakLabel=DC5368" alt="GitHub Streak"/>
 
 </div>
