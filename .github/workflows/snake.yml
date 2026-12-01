@@ -28,4 +28,5 @@ jobs:
           git config user.email github-actions@github.com
           git add -A .
           git commit -m "generated snake" || true
+          git pull --rebase origin main || true
           git push
