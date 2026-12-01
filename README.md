@@ -95,7 +95,35 @@ Official Model Context Protocol server that lets Claude, ChatGPT, Gemini and Cur
 
 ---
 
-### `03` — TECHNOLOGY STACK
+### `03` — OPEN SOURCE
+
+A growing collection of **zero-dependency TypeScript tools** and a production-grade **MCP server** for AI agents.
+
+<div align="center">
+
+<a href="https://github.com/RaihNoDev2/devkit-mcp">
+  <img src="https://img.shields.io/badge/%E2%AD%90_devkit--mcp-MCP_server_%C2%B7_17_tools-DC5368?style=for-the-badge&labelColor=0D1117" alt="devkit-mcp"/>
+</a>
+
+</div>
+
+| Project | Description |
+|---------|-------------|
+| **[devkit-mcp](https://github.com/RaihNoDev2/devkit-mcp)** | MCP server with **17 tools** for AI agents — encoding, hashing, text, CPF/CNPJ/Pix, money, cron & JSON. |
+| **[pix-utils](https://github.com/RaihNoDev2/pix-utils)** | Gerador, parser e validador de BR Code (Pix). |
+| **[br-validate](https://github.com/RaihNoDev2/br-validate)** | Validação de CPF, CNPJ, CEP, telefone e chave Pix. |
+| **[env-guard](https://github.com/RaihNoDev2/env-guard)** | Validação type-safe de variáveis de ambiente. |
+| **[mcp-scaffold](https://github.com/RaihNoDev2/mcp-scaffold)** | CLI que gera servidores MCP. |
+| **[git-commit-ai](https://github.com/RaihNoDev2/git-commit-ai)** | Commits convencionais a partir do `git diff`. |
+| **[readme-forge](https://github.com/RaihNoDev2/readme-forge)** | Gerador de README profissional. |
+| **[tiny-lang](https://github.com/RaihNoDev2/tiny-lang)** | Interpretador de linguagem (lexer + parser + evaluator). |
+| **[slugify-br](https://github.com/RaihNoDev2/slugify-br)** | Slugify com acentos e stopwords PT-BR. |
+| **[money-br](https://github.com/RaihNoDev2/money-br)** | Parse e formatação de BRL sem erro de ponto flutuante. |
+| **[cron-explain](https://github.com/RaihNoDev2/cron-explain)** | Explica e calcula execuções de expressões cron. |
+
+---
+
+### `04` — TECHNOLOGY STACK
 
 <div align="center">
 
@@ -119,7 +147,7 @@ Official Model Context Protocol server that lets Claude, ChatGPT, Gemini and Cur
 
 ---
 
-### `04` — GITHUB ANALYTICS
+### `05` — GITHUB ANALYTICS
 
 <div align="center">
 
@@ -139,7 +167,7 @@ Official Model Context Protocol server that lets Claude, ChatGPT, Gemini and Cur
 
 ---
 
-### `05` — 3D CONTRIBUTIONS
+### `06` — 3D CONTRIBUTIONS
 
 <div align="center">
 
@@ -149,7 +177,7 @@ Official Model Context Protocol server that lets Claude, ChatGPT, Gemini and Cur
 
 ---
 
-### `06` — CONTRIBUTION SNAKE
+### `07` — CONTRIBUTION SNAKE
 
 <div align="center">
 
