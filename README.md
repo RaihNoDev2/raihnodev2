@@ -47,17 +47,6 @@
 | Software Engineering | Architecture, performance and maintainability |
 | Infrastructure | Deployment, hosting and cloud services |
 
-## GitHub Statistics
-
-<div align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=RaihNoDev2&show_icons=true&theme=github_dark&hide_border=true&count_private=true" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=RaihNoDev2&layout=compact&theme=github_dark&hide_border=true" />
-</div>
-
-<div align="center">
-  <img width="90%" src="https://github-readme-streak-stats.herokuapp.com/?user=RaihNoDev2&theme=github-dark-blue&hide_border=true" />
-</div>
-
 ## Connect With Me
 
 <div align="center">
