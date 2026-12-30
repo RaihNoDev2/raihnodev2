@@ -1,60 +1,82 @@
-
 <div align="center">
-  <img src="https://i.imgur.com/5md4lxb.png" width="180" alt="RaihNoDev2" />
-  <h1>Hey, I'm RaihNoDev2 👋</h1>
-  <p>
-    <strong>Backend Developer · Software Engineer</strong>
-  </p>
-  <p>
-    Building software, APIs and automation systems.
-    Focused on backend engineering and solving real-world problems through code.
-  </p>
-  <img src="https://komarev.com/ghpvc/?username=RaihNoDev2&style=flat&color=blue" alt="Profile views" />
+
+```
+╔══════════════════════════════════════════╗
+║                                          ║
+║           R A I H N O D E V              ║
+║                                          ║
+║     backend · systems · automation       ║
+║                                          ║
+╚══════════════════════════════════════════╝
+```
+
+<br>
+
+<img src="https://i.imgur.com/5md4lxb.png" width="140" alt="avatar" />
+
+<br>
+
+**Software Engineer** focused on backend systems, APIs and automation.  
+I build things that work — clean, fast and reliable.
+
+<br>
+
+[![GitHub](https://img.shields.io/badge/-RaihNoDev2-161b22?style=flat-square&logo=github&logoColor=white)](https://github.com/RaihNoDev2)
+&nbsp;&nbsp;
+![Views](https://komarev.com/ghpvc/?username=RaihNoDev2&style=flat-square&color=161b22&label=views)
+
 </div>
 
----
+<br>
 
-## About Me
+## ◈ Stack
 
-- Backend developer focused on building applications and services.
-- Interested in API development, automation and software architecture.
-- Constantly exploring new technologies and improving my engineering skills.
-- I enjoy turning ideas into functional and reliable software.
+```
+ Languages       JS · TS · Python · Java
+ Backend         Node.js · Express · NestJS · FastAPI
+ Data            MongoDB · PostgreSQL · MySQL · Redis
+ Infra           Docker · Linux · Cloudflare · Vercel
+ Tools           Git · GitHub · VS Code
+```
 
-## Tech Stack
+<br>
 
-### Languages
-<p>
-  <img src="https://skillicons.dev/icons?i=js,ts,python,java" />
-</p>
+## ◈ What I Do
 
-### Backend & Database
-<p>
-  <img src="https://skillicons.dev/icons?i=nodejs,express,nestjs,fastapi,mongodb,mysql,postgres,redis" />
-</p>
+```
+ → Design and build backend APIs and services
+ → Automation systems, bots and integrations
+ → Software architecture with focus on performance
+ → Deployment, infrastructure and cloud ops
+```
 
-### Tools & Infrastructure
-<p>
-  <img src="https://skillicons.dev/icons?i=git,github,linux,docker,cloudflare,vercel,vscode" />
-</p>
+<br>
 
-## What I Work With
+## ◈ Projects
 
-| Area | Focus |
-|---|---|
-| Backend Development | APIs, services and server-side applications |
-| Automation | Bots, integrations and automated workflows |
-| Software Engineering | Architecture, performance and maintainability |
-| Infrastructure | Deployment, hosting and cloud services |
+| Project | Description |
+|:--------|:------------|
+| [**Mint Solutions**](https://github.com/RaihNoDev2/Mint-Solutions) | Full-stack solution project |
+| [**Yume Bot**](https://github.com/RaihNoDev2/yume-bot) | Discord bot with custom features |
 
-## Connect With Me
+<br>
+
+## ◈ Stats
 
 <div align="center">
-  <a href="https://github.com/RaihNoDev2">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
+
+<img src="https://github-readme-stats.vercel.app/api?username=RaihNoDev2&show_icons=true&hide_border=true&bg_color=0d1117&title_color=c9d1d9&text_color=8b949e&icon_color=58a6ff&hide_title=true&hide_rank=true" width="420" />
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=RaihNoDev2&layout=compact&hide_border=true&bg_color=0d1117&title_color=c9d1d9&text_color=8b949e&langs_count=6&hide_title=true" width="320" />
+
 </div>
 
+<br>
+
 <div align="center">
-  <sub>Building, learning and improving every day.</sub>
+
+```
+building, learning and shipping every day.
+```
+
 </div>
